@@ -21,23 +21,23 @@ export function Navbar() {
         scrolled || open ? "bg-navy-deep/95 shadow-lg backdrop-blur-md" : "bg-transparent",
       )}
     >
-      <nav className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-5 py-2 lg:px-8" aria-label="Principal">
-        <a href="#inicio" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Logo Fundación Neder Horta" width={56} height={56} className="size-14 object-contain drop-shadow" />
-          <span className="hidden leading-tight text-on-navy sm:block">
-            <span className="block font-display text-lg">Fundación</span>
-            <span className="block font-display text-lg text-red">Neder Horta</span>
+      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-5 lg:px-8" aria-label="Principal">
+        <a href="#inicio" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
+          <img src={logo} alt="Logo Fundación Neder Horta" width={44} height={44} className="size-11 object-contain drop-shadow" />
+          <span className="hidden whitespace-nowrap text-on-navy sm:block">
+            <span className="block font-display text-xs leading-none tracking-wider">Fundación</span>
+            <span className="block font-display text-sm leading-tight text-red">Neder Horta</span>
           </span>
         </a>
-        <ul className="hidden items-center gap-1 xl:flex">
+        <ul className="hidden items-center gap-0.5 xl:flex">
           {NAV.map((n) => (
             <li key={n.id}>
               <a
                 href={`#${n.id}`}
-                className="group relative px-3 py-2 text-sm font-semibold uppercase tracking-wider text-on-navy/85 transition-colors hover:text-on-navy"
+                className="group relative whitespace-nowrap px-2.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-on-navy/85 transition-colors hover:text-on-navy"
               >
                 {n.label}
-                <span className="absolute inset-x-3 bottom-0.5 h-0.5 origin-left scale-x-0 bg-red transition-transform group-hover:scale-x-100" />
+                <span className="absolute inset-x-2.5 bottom-0.5 h-0.5 origin-left scale-x-0 bg-red transition-transform group-hover:scale-x-100" />
               </a>
             </li>
           ))}
@@ -47,7 +47,7 @@ export function Navbar() {
             href={whatsappLink("Hola, quiero apoyar a la Fundación Neder Horta.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden rounded-sm bg-red px-5 py-3 text-sm font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-10px_var(--red)] md:inline-flex"
+            className="hidden shrink-0 whitespace-nowrap rounded-sm bg-red px-4 py-2 text-xs font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_8px_20px_-8px_var(--red)] md:inline-flex"
           >
             Apoyar la fundación
           </a>

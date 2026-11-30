@@ -1,4 +1,5 @@
 import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, MapPin, MessageCircle, Package, Users } from "lucide-react";
+export { NederHortaSection } from "./NederHorta";
 import hero from "@/assets/hero-kids-field.jpg";
 import pBaseball from "@/assets/program-baseball.jpg";
 import pBasket from "@/assets/program-basketball.jpg";
@@ -6,8 +7,7 @@ import pValues from "@/assets/program-values.jpg";
 import pEdu from "@/assets/program-education.jpg";
 import pVolley from "@/assets/program-volleyball.jpg";
 import logo from "@/assets/fundeha-logo.png";
-import nederBateo from "@/assets/neder-bateo.webp";
-import nederAstros from "@/assets/neder-astros.webp";
+import nederBateo from "@/assets/neder-astros-full.jpg";
 import nederBolivar from "@/assets/neder-bolivar.png";
 import flyerNavidad from "@/assets/flyer-navidad.webp";
 import flyerVelitas from "@/assets/flyer-velitas.png";
@@ -53,92 +53,82 @@ export function Hero() {
 
 export function About() {
   return (
-    <section id="nosotros" className="relative overflow-hidden bg-background py-24 lg:py-36">
-      <div className="mx-auto grid max-w-7xl gap-16 px-5 lg:grid-cols-12 lg:px-8">
-        <Reveal className="relative lg:col-span-6">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
-            <img src={nederBateo} alt="Neder Horta al bate en su etapa como beisbolista" loading="lazy" className="size-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/60 via-transparent to-transparent" />
-          </div>
-          <div className="absolute -bottom-8 -right-6 w-2/5 overflow-hidden rounded-sm border-8 border-background shadow-2xl lg:-right-8">
-            <img src={nederAstros} alt="Neder Horta con uniforme de béisbol" loading="lazy" className="aspect-[3/4] size-full object-cover" />
-          </div>
-          <span className="absolute -left-4 -top-4 bg-red px-6 py-3 font-display text-2xl text-primary-foreground shadow-xl">#33</span>
-        </Reveal>
-        <div className="lg:col-span-6 lg:pl-12">
-          <Reveal>
-            <Eyebrow>Nosotros</Eyebrow>
-            <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">
-              Más que deporte, <span className="text-red">construimos oportunidades.</span>
-            </h2>
-            <p className="mt-8 text-lg leading-relaxed text-muted-foreground">
-              La Fundación Neder Horta nace de la pasión por el deporte de quien le da su nombre: Neder Horta, beisbolista cartagenero. Hoy esa pasión se convierte en una herramienta para fomentar el desarrollo, la integración, el aprendizaje y el bienestar de niños y jóvenes de Cartagena.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              A través del béisbol, el fútbol, el baloncesto y el voleibol, acompañamos a cada participante para que crezca con disciplina, trabajo en equipo y confianza en sí mismo.
-            </p>
-          </Reveal>
-          <Reveal delay={150}>
-            <blockquote className="relative mt-12 border-l-4 border-red bg-navy p-8 text-on-navy sm:p-10">
-              <span aria-hidden className="absolute -top-6 right-6 font-display text-8xl text-red">“</span>
-              <p className="font-display text-3xl normal-case sm:text-4xl">Creemos que cada niño merece la oportunidad de descubrir su potencial.</p>
-              <footer className="mt-4 text-sm uppercase tracking-widest text-gold">Fundación Neder Horta</footer>
-            </blockquote>
-          </Reveal>
-          <Reveal delay={250}>
-            <ul className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
-              {["Béisbol", "Fútbol", "Baloncesto", "Voleibol"].map((s) => (
-                <li key={s} className="border-t-2 border-navy pt-3 font-display text-xl text-navy">{s}</li>
-              ))}
-            </ul>
-          </Reveal>
-          <Reveal delay={300}>
-            <div className="mt-12 overflow-hidden rounded-sm bg-gradient-to-br from-navy-deep to-navy p-8 shadow-2xl">
-              <div className="flex items-center gap-2">
-                <span className="text-3xl">🏆</span>
-                <h3 className="font-display text-2xl text-on-navy">Neder Horta: Una trayectoria ganadora</h3>
-              </div>
-              <p className="mt-3 text-lg text-on-navy-muted italic">"El equipo que dirijo, el equipo que llevo a la final."</p>
-              <div className="mt-8 grid gap-6 sm:grid-cols-2">
-                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
-                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground shadow-lg">
-                    <span className="font-display text-3xl font-bold">14</span>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl text-on-navy">Años en MLB</p>
-                    <p className="text-sm text-on-navy-muted">Scout profesional</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
-                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground shadow-lg">
-                    <span className="font-display text-3xl font-bold">4</span>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl text-on-navy">Títulos</p>
-                    <p className="text-sm text-on-navy-muted">4 de 8 finales ganadas</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
-                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-gold text-navy-deep shadow-lg">
-                    <span className="text-3xl">🇨🇴</span>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl text-on-navy">Selección Colombia</p>
-                    <p className="text-sm text-on-navy-muted">Oro Panamericanos 2023</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
-                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-gold text-navy-deep shadow-lg">
-                    <span className="text-3xl">⭐</span>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl text-on-navy">Etiqueta Ganador</p>
-                    <p className="text-sm text-on-navy-muted">Mánager del Año 2011-2012</p>
-                  </div>
+    <section id="nosotros" className="relative overflow-x-clip bg-background py-24 lg:py-32">
+      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
+
+          {/* ── Imagen (sticky en desktop para evitar espacio vacío) ── */}
+          <div className="lg:sticky lg:top-24 lg:col-span-5">
+            <Reveal className="relative">
+              <div className="relative aspect-[3/4] max-h-[600px] w-full overflow-hidden rounded-sm shadow-2xl">
+                <img src={nederBateo} alt="Neder Horta con uniforme de los Astros sosteniendo un bate" loading="lazy" className="size-full object-cover object-top" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/75 via-transparent to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 text-on-navy">
+                  <p className="text-xs font-bold uppercase tracking-widest text-gold">Cartagena · 1985</p>
+                  <p className="mt-1 font-display text-2xl">Neder Horta · Houston Astros</p>
                 </div>
               </div>
-            </div>
-          </Reveal>
+              <span className="absolute -left-3 -top-3 bg-red px-5 py-2.5 font-display text-2xl text-primary-foreground shadow-xl">#33</span>
+            </Reveal>
+          </div>
+
+          {/* ── Texto ── */}
+          <div className="flex flex-col gap-7 lg:col-span-7">
+            <Reveal>
+              <Eyebrow>Nosotros</Eyebrow>
+              <h2 className="mt-4 font-display text-4xl text-navy sm:text-5xl lg:text-6xl">
+                Más que deporte, <span className="text-red">construimos oportunidades.</span>
+              </h2>
+              <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
+                La Fundación Neder Horta nace de la pasión por el deporte de quien le da su nombre: Neder Horta, beisbolista cartagenero. Hoy esa pasión se convierte en una herramienta para fomentar el desarrollo, la integración, el aprendizaje y el bienestar de niños y jóvenes de Cartagena.
+              </p>
+              <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
+                A través del béisbol, el fútbol, el baloncesto y el voleibol, acompañamos a cada participante para que crezca con disciplina, trabajo en equipo y confianza en sí mismo.
+              </p>
+            </Reveal>
+            <Reveal delay={100}>
+              <blockquote className="relative border-l-4 border-red bg-navy p-7 text-on-navy">
+                <span aria-hidden className="absolute -top-5 right-5 font-display text-7xl leading-none text-red">“</span>
+                <p className="font-display text-2xl normal-case sm:text-3xl">Creemos que cada niño merece la oportunidad de descubrir su potencial.</p>
+                <footer className="mt-3 text-sm uppercase tracking-widest text-gold">Fundación Neder Horta</footer>
+              </blockquote>
+            </Reveal>
+            <Reveal delay={180}>
+              <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {["Béisbol", "Fútbol", "Baloncesto", "Voleibol"].map((s) => (
+                  <li key={s} className="border-t-2 border-navy pt-3 font-display text-lg text-navy">{s}</li>
+                ))}
+              </ul>
+            </Reveal>
+            <Reveal delay={240}>
+              <div className="rounded-sm bg-gradient-to-br from-navy-deep to-navy p-6 shadow-xl">
+                <div className="flex items-center gap-3">
+                  <span className="text-2xl">🏆</span>
+                  <div>
+                    <h3 className="font-display text-xl text-on-navy">Neder Horta: El hombre campeón</h3>
+                    <p className="text-xs text-on-navy-muted">Pelotero · Scout MLB · Mánager · Selección Colombia</p>
+                  </div>
+                </div>
+                <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                  {[
+                    { n: "14", label: "Años MLB", color: "bg-red text-primary-foreground" },
+                    { n: "4", label: "Títulos", color: "bg-red text-primary-foreground" },
+                    { n: "🥇", label: "Panam.", color: "bg-gold text-navy-deep" },
+                    { n: "8", label: "Finales", color: "bg-gold text-navy-deep" },
+                  ].map((s) => (
+                    <div key={s.label} className={`flex flex-col items-center rounded-sm ${s.color} p-3 text-center`}>
+                      <span className="font-display text-2xl font-bold leading-none">{s.n}</span>
+                      <span className="mt-1 text-[0.6rem] font-bold uppercase tracking-widest opacity-90">{s.label}</span>
+                    </div>
+                  ))}
+                </div>
+                <a href="#neder-horta" className="mt-4 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-gold transition-colors hover:text-on-navy">
+                  Ver trayectoria completa <ArrowRight className="size-4" />
+                </a>
+              </div>
+            </Reveal>
+          </div>
+
         </div>
       </div>
     </section>

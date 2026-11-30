@@ -10,6 +10,7 @@ export function whatsappLink(message = "Hola, quiero conocer más sobre la Funda
 export const NAV = [
   { id: "inicio", label: "Inicio" },
   { id: "nosotros", label: "Nosotros" },
+  { id: "neder-horta", label: "Neder Horta" },
   { id: "programas", label: "Programas" },
   { id: "actividades", label: "Actividades" },
   { id: "galeria", label: "Galería" },
