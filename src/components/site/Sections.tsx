@@ -55,16 +55,17 @@ export function About() {
   return (
     <section id="nosotros" className="relative overflow-hidden bg-background py-24 lg:py-36">
       <div className="mx-auto grid max-w-7xl gap-16 px-5 lg:grid-cols-12 lg:px-8">
-        <Reveal className="relative lg:col-span-5">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
+        <Reveal className="relative lg:col-span-6">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
             <img src={nederBateo} alt="Neder Horta al bate en su etapa como beisbolista" loading="lazy" className="size-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/60 via-transparent to-transparent" />
           </div>
-          <div className="absolute -bottom-10 -right-4 w-2/5 overflow-hidden rounded-sm border-8 border-background shadow-2xl sm:-right-10">
+          <div className="absolute -bottom-8 -right-6 w-2/5 overflow-hidden rounded-sm border-8 border-background shadow-2xl lg:-right-8">
             <img src={nederAstros} alt="Neder Horta con uniforme de béisbol" loading="lazy" className="aspect-[3/4] size-full object-cover" />
           </div>
-          <span className="absolute -left-3 -top-3 bg-red px-4 py-2 font-display text-xl text-primary-foreground">#33</span>
+          <span className="absolute -left-4 -top-4 bg-red px-6 py-3 font-display text-2xl text-primary-foreground shadow-xl">#33</span>
         </Reveal>
-        <div className="lg:col-span-7 lg:pl-8">
+        <div className="lg:col-span-6 lg:pl-12">
           <Reveal>
             <Eyebrow>Nosotros</Eyebrow>
             <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">
@@ -92,44 +93,47 @@ export function About() {
             </ul>
           </Reveal>
           <Reveal delay={300}>
-            <div className="mt-12 rounded-sm bg-muted p-8">
-              <h3 className="font-display text-2xl text-navy">Neder Horta: Una trayectoria ganadora</h3>
-              <p className="mt-3 text-muted-foreground">El equipo que dirijo, el equipo que llevo a la final.</p>
-              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                <div className="flex items-start gap-3">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
-                    <span className="font-display text-lg">14</span>
+            <div className="mt-12 overflow-hidden rounded-sm bg-gradient-to-br from-navy-deep to-navy p-8 shadow-2xl">
+              <div className="flex items-center gap-2">
+                <span className="text-3xl">🏆</span>
+                <h3 className="font-display text-2xl text-on-navy">Neder Horta: Una trayectoria ganadora</h3>
+              </div>
+              <p className="mt-3 text-lg text-on-navy-muted italic">"El equipo que dirijo, el equipo que llevo a la final."</p>
+              <div className="mt-8 grid gap-6 sm:grid-cols-2">
+                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
+                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground shadow-lg">
+                    <span className="font-display text-3xl font-bold">14</span>
                   </div>
                   <div>
-                    <p className="font-display text-lg text-navy">Años en MLB</p>
-                    <p className="text-sm text-muted-foreground">Scout para Cleveland y St. Louis Cardinals</p>
+                    <p className="font-display text-xl text-on-navy">Años en MLB</p>
+                    <p className="text-sm text-on-navy-muted">Scout profesional</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
-                    <span className="font-display text-lg">4</span>
+                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
+                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground shadow-lg">
+                    <span className="font-display text-3xl font-bold">4</span>
                   </div>
                   <div>
-                    <p className="font-display text-lg text-navy">Títulos</p>
-                    <p className="text-sm text-muted-foreground">Campeón en 4 de 8 finales</p>
+                    <p className="font-display text-xl text-on-navy">Títulos</p>
+                    <p className="text-sm text-on-navy-muted">4 de 8 finales ganadas</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
-                    <span className="font-display text-lg">🇨🇴</span>
+                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
+                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-gold text-navy-deep shadow-lg">
+                    <span className="text-3xl">🇨🇴</span>
                   </div>
                   <div>
-                    <p className="font-display text-lg text-navy">Selección Colombia</p>
-                    <p className="text-sm text-muted-foreground">Oro Panamericanos 2023</p>
+                    <p className="font-display text-xl text-on-navy">Selección Colombia</p>
+                    <p className="text-sm text-on-navy-muted">Oro Panamericanos 2023</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
-                    <span className="font-display text-lg">⭐</span>
+                <div className="flex items-center gap-4 rounded-sm bg-navy/50 p-4 transition-all hover:bg-navy hover:scale-105">
+                  <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-gold text-navy-deep shadow-lg">
+                    <span className="text-3xl">⭐</span>
                   </div>
                   <div>
-                    <p className="font-display text-lg text-navy">Etiqueta Ganador</p>
-                    <p className="text-sm text-muted-foreground">Mánager del Año 2011-2012</p>
+                    <p className="font-display text-xl text-on-navy">Etiqueta Ganador</p>
+                    <p className="text-sm text-on-navy-muted">Mánager del Año 2011-2012</p>
                   </div>
                 </div>
               </div>
