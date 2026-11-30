@@ -91,6 +91,50 @@ export function About() {
               ))}
             </ul>
           </Reveal>
+          <Reveal delay={300}>
+            <div className="mt-12 rounded-sm bg-muted p-8">
+              <h3 className="font-display text-2xl text-navy">Neder Horta: Una trayectoria ganadora</h3>
+              <p className="mt-3 text-muted-foreground">El equipo que dirijo, el equipo que llevo a la final.</p>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <div className="flex items-start gap-3">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
+                    <span className="font-display text-lg">14</span>
+                  </div>
+                  <div>
+                    <p className="font-display text-lg text-navy">Años en MLB</p>
+                    <p className="text-sm text-muted-foreground">Scout para Cleveland y St. Louis Cardinals</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
+                    <span className="font-display text-lg">4</span>
+                  </div>
+                  <div>
+                    <p className="font-display text-lg text-navy">Títulos</p>
+                    <p className="text-sm text-muted-foreground">Campeón en 4 de 8 finales</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
+                    <span className="font-display text-lg">🇨🇴</span>
+                  </div>
+                  <div>
+                    <p className="font-display text-lg text-navy">Selección Colombia</p>
+                    <p className="text-sm text-muted-foreground">Oro Panamericanos 2023</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-red text-primary-foreground">
+                    <span className="font-display text-lg">⭐</span>
+                  </div>
+                  <div>
+                    <p className="font-display text-lg text-navy">Etiqueta Ganador</p>
+                    <p className="text-sm text-muted-foreground">Mánager del Año 2011-2012</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>
