@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, MapPin, MessageCircle, Package, Users } from "lucide-react";
+import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, MapPin, MessageCircle, Package, Users } from "lucide-react";
 import hero from "@/assets/hero-kids-field.jpg";
 import pBaseball from "@/assets/program-baseball.jpg";
 import pBasket from "@/assets/program-basketball.jpg";
@@ -18,6 +18,7 @@ import { Eyebrow, Reveal } from "./Reveal";
 import { Gallery } from "./Gallery";
 import { ContactForm } from "./ContactForm";
 import { ADDRESS, MAPS_URL, NAV, SOCIALS, WHATSAPP_DISPLAY, whatsappLink } from "./data";
+import { useEffect, useState } from "react";
 
 const btnRed = "inline-flex items-center justify-center gap-2 rounded-sm bg-red px-7 py-4 font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-10px_var(--red)]";
 const btnGhost = "inline-flex items-center justify-center gap-2 rounded-sm border-2 border-on-navy/70 px-7 py-4 font-bold uppercase tracking-wider text-on-navy transition hover:bg-on-navy hover:text-navy-deep";
@@ -118,13 +119,13 @@ export function Programs() {
         <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
           {PROGRAMS.map((p, i) => (
             <Reveal key={p.n} delay={i * 80} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
-              <article className="group relative h-[26rem] overflow-hidden rounded-sm">
+              <article className="group relative h-[26rem] overflow-hidden rounded-sm shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                 <img src={p.img} alt={p.title} loading="lazy" width={1024} height={1280} className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-110" />
-                <div className="absolute inset-0 bg-linear-to-t from-navy-deep via-navy-deep/50 to-transparent" />
-                <span className="absolute right-5 top-4 font-display text-6xl text-outline">{p.n}</span>
+                <div className="absolute inset-0 bg-linear-to-t from-navy-deep via-navy-deep/50 to-transparent transition-all duration-300 group-hover:from-navy-deep/90" />
+                <span className="absolute right-5 top-4 font-display text-6xl text-outline transition-transform duration-300 group-hover:scale-110">{p.n}</span>
                 <div className="absolute inset-x-0 bottom-0 p-7">
-                  <span className="text-3xl" aria-hidden>{p.emoji}</span>
-                  <h3 className="mt-3 font-display text-3xl">{p.title}</h3>
+                  <span className="text-3xl transition-transform duration-300 group-hover:scale-125" aria-hidden>{p.emoji}</span>
+                  <h3 className="mt-3 font-display text-3xl transition-colors duration-300 group-hover:text-red">{p.title}</h3>
                   <p className="mt-3 max-h-0 overflow-hidden text-on-navy-muted opacity-0 transition-all duration-500 group-hover:max-h-40 group-hover:opacity-100 max-lg:max-h-40 max-lg:opacity-100">{p.text}</p>
                   <span className="mt-4 block h-1 w-12 bg-red transition-all duration-500 group-hover:w-full" />
                 </div>
@@ -175,17 +176,17 @@ export function Activities() {
         <div className="mt-6 grid gap-6 md:grid-cols-3">
           {rest.map((a, i) => (
             <Reveal key={a.title} delay={i * 100}>
-              <article className="group h-full border-b-4 border-navy bg-card transition hover:border-red">
+              <article className="group h-full border-b-4 border-navy bg-card transition-all duration-300 hover:-translate-y-2 hover:border-red hover:shadow-xl">
                 <div className="overflow-hidden"><img src={a.img} alt={a.title} loading="lazy" className="aspect-square w-full object-cover transition duration-700 group-hover:scale-105" /></div>
                 <div className="p-6">
                   <div className="flex items-center justify-between text-xs font-bold uppercase tracking-widest">
-                    <span className="text-red">{a.tag}</span>
+                    <span className="text-red transition-colors duration-300 group-hover:scale-110">{a.tag}</span>
                     <span className="text-muted-foreground">{a.date}</span>
                   </div>
-                  <h3 className="mt-3 font-display text-3xl text-navy">{a.title}</h3>
+                  <h3 className="mt-3 font-display text-3xl text-navy transition-colors duration-300 group-hover:text-red">{a.title}</h3>
                   <p className="mt-3 text-muted-foreground">{a.text}</p>
-                  <a href={whatsappLink(a.msg)} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy group-hover:text-red">
-                    Conocer más <ArrowRight className="size-4" />
+                  <a href={whatsappLink(a.msg)} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy transition-all duration-300 group-hover:text-red group-hover:translate-x-1">
+                    Conocer más <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
                 </div>
               </article>
@@ -243,11 +244,11 @@ export function Help() {
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {WAYS.map((w, i) => (
             <Reveal key={w.title} delay={i * 80}>
-              <a href={whatsappLink(w.msg)} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col bg-navy-deep p-7 text-on-navy transition hover:-translate-y-1.5 hover:bg-navy">
-                <w.icon className="size-9 text-red transition group-hover:scale-110" />
-                <h3 className="mt-6 font-display text-2xl">{w.title}</h3>
+              <a href={whatsappLink(w.msg)} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col bg-navy-deep p-7 text-on-navy transition-all duration-300 hover:-translate-y-2 hover:bg-navy hover:shadow-xl">
+                <w.icon className="size-9 text-red transition-all duration-300 group-hover:scale-110 group-hover:rotate-12" />
+                <h3 className="mt-6 font-display text-2xl transition-colors duration-300 group-hover:text-red">{w.title}</h3>
                 <p className="mt-3 flex-1 text-sm text-on-navy-muted">{w.text}</p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-gold">Escríbenos <ArrowUpRight className="size-4" /></span>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-gold transition-all duration-300 group-hover:translate-x-1">Escríbenos <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" /></span>
               </a>
             </Reveal>
           ))}
@@ -343,8 +344,41 @@ export function Footer() {
 
 export function WhatsAppFloat() {
   return (
-    <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" className="fixed bottom-5 right-5 z-40 inline-flex size-14 items-center justify-center rounded-full bg-red text-primary-foreground shadow-xl transition hover:scale-110">
+    <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" className="fixed bottom-5 right-5 z-40 inline-flex size-14 items-center justify-center rounded-full bg-red text-primary-foreground shadow-xl transition-all duration-300 hover:scale-110 animate-[pulse_2s_ease-in-out_infinite]">
       <MessageCircle className="size-7" />
     </a>
+  );
+}
+
+export function BackToTop() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const toggleVisibility = () => {
+      if (window.scrollY > 400) {
+        setIsVisible(true);
+      } else {
+        setIsVisible(false);
+      }
+    };
+
+    window.addEventListener("scroll", toggleVisibility, { passive: true });
+    return () => window.removeEventListener("scroll", toggleVisibility);
+  }, []);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  if (!isVisible) return null;
+
+  return (
+    <button
+      onClick={scrollToTop}
+      aria-label="Volver arriba"
+      className="fixed bottom-5 left-5 z-40 inline-flex size-12 items-center justify-center rounded-full bg-navy text-on-navy shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-red hover:text-primary-foreground md:bottom-20 md:left-10"
+    >
+      <ArrowUp className="size-5" />
+    </button>
   );
 }
