@@ -1,19 +1,31 @@
-import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, MapPin, MessageCircle, Package, Users } from "lucide-react";
+import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, Heart, MapPin, MessageCircle, Package, Users } from "lucide-react";
 export { NederHortaSection } from "./NederHorta";
-import hero from "@/assets/hero-kids-field.jpg";
+import hero from "@/assets/hero-baseball.jpg";
 import pBaseball from "@/assets/program-baseball.jpg";
-import pBasket from "@/assets/program-basketball.jpg";
-import pValues from "@/assets/program-values.jpg";
-import pEdu from "@/assets/program-education.jpg";
-import pVolley from "@/assets/program-volleyball.jpg";
 import logo from "@/assets/fundeha-logo.png";
 import nederBateo from "@/assets/neder-astros-full.jpg";
-import nederBolivar from "@/assets/neder-bolivar.png";
 import flyerNavidad from "@/assets/flyer-navidad.webp";
 import flyerVelitas from "@/assets/flyer-velitas.png";
 import flyerAfiliaciones from "@/assets/flyer-afiliaciones.png";
 import flyerDonar from "@/assets/flyer-donar.webp";
-import flyerFundacion from "@/assets/flyer-fundacion.png";
+import gEquipoInicios from "@/assets/galeria-equipo-inicios.jpg";
+import gAstrosCard from "@/assets/galeria-astros-card.jpg";
+import gHorta33 from "@/assets/galeria-horta-33.jpg";
+import gBolivarEquipo from "@/assets/galeria-bolivar-equipo.jpg";
+import gTigresAbrazo from "@/assets/galeria-tigres-abrazo.jpg";
+import gWbscMexico from "@/assets/galeria-wbsc-mexico.jpg";
+import gColombiaEmocion from "@/assets/galeria-tigres-himno.jpg";
+import gTigresCampo from "@/assets/galeria-colombia-emocion.jpg";
+import gDeportista2021 from "@/assets/galeria-tigres-campo.jpg";
+import gTigresHimno from "@/assets/galeria-deportista-2021.jpg";
+import gBolivarJoven from "@/assets/galeria-bolivar-joven.jpg";
+import gPanamCampeones from "@/assets/galeria-panam-campeones.jpg";
+import gPremiosAltius from "@/assets/galeria-premios-altius.jpg";
+import gAnilloCardinals from "@/assets/galeria-anillo-cardinals.jpg";
+import gAnilloDetalle from "@/assets/galeria-anillo-horta-detalle.jpg";
+import gAnilloAstros from "@/assets/galeria-anillo-astros.jpg";
+import gAnillosHorta from "@/assets/galeria-anillos-horta.jpg";
+import mencionBatboy from "@/assets/mencion-batboy.jpg";
 import { Eyebrow, Reveal } from "./Reveal";
 import { Gallery } from "./Gallery";
 import { ContactForm } from "./ContactForm";
@@ -26,19 +38,19 @@ const btnGhost = "inline-flex items-center justify-center gap-2 rounded-sm borde
 export function Hero() {
   return (
     <section id="inicio" className="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-navy-deep text-on-navy">
-      <img src={hero} alt="Niños y jóvenes jugando fútbol al atardecer en Cartagena" width={1920} height={1088} fetchPriority="high" className="absolute inset-0 -z-20 size-full object-cover object-[70%_center]" />
+      <img src={hero} alt="Joven pelotero practicando béisbol al atardecer en Cartagena" width={1920} height={1080} fetchPriority="high" className="absolute inset-0 -z-20 size-full object-cover object-[75%_center]" />
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy-deep/80 to-navy/20" />
       <div className="absolute inset-0 -z-10 bg-linear-to-t from-navy-deep via-transparent to-transparent" />
       <span aria-hidden className="pointer-events-none absolute -right-6 top-20 font-display text-[16rem] text-outline md:text-[26rem]">33</span>
       <div className="mx-auto w-full max-w-7xl px-5 pb-20 pt-32 lg:px-8 lg:pb-28">
         <Reveal>
-          <Eyebrow light>Cartagena · Colombia</Eyebrow>
+          <Eyebrow light>Cartagena · Béisbol y formación</Eyebrow>
           <h1 className="mt-6 max-w-4xl font-display text-5xl sm:text-7xl lg:text-8xl">
-            El deporte <span className="text-red">transforma</span> vidas.
-            <span className="mt-2 block text-3xl sm:text-5xl lg:text-6xl">Juntos construimos oportunidades.</span>
+            El béisbol <span className="text-red">transforma</span> vidas.
+            <span className="mt-2 block text-3xl sm:text-5xl lg:text-6xl">Formando talento, disciplina y futuro.</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg text-on-navy-muted sm:text-xl">
-            Promovemos el desarrollo integral de niños y jóvenes a través del deporte, la educación y la inclusión, creando oportunidades para crecer, aprender y soñar.
+            Acompañamos el desarrollo de niños y jóvenes en Cartagena a través del béisbol, la disciplina y los valores, inspirados en el legado de Néder Horta.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a href="#nosotros" className={btnRed}>Conoce nuestra fundación <ArrowRight className="size-5" /></a>
@@ -64,8 +76,8 @@ export function About() {
                 <img src={nederBateo} alt="Neder Horta con uniforme de los Astros sosteniendo un bate" loading="lazy" className="size-full object-cover object-top" />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/75 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-on-navy">
-                  <p className="text-xs font-bold uppercase tracking-widest text-gold">Cartagena · 1985</p>
-                  <p className="mt-1 font-display text-2xl">Neder Horta · Houston Astros</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-gold">Ligas Menores · 1985</p>
+                  <p className="mt-1 font-display text-2xl">Neder Horta · Org. Houston Astros</p>
                 </div>
               </div>
               <span className="absolute -left-3 -top-3 bg-red px-5 py-2.5 font-display text-2xl text-primary-foreground shadow-xl">#33</span>
@@ -80,10 +92,10 @@ export function About() {
                 Más que deporte, <span className="text-red">construimos oportunidades.</span>
               </h2>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                La Fundación Neder Horta nace de la pasión por el deporte de quien le da su nombre: Neder Horta, beisbolista cartagenero. Hoy esa pasión se convierte en una herramienta para fomentar el desarrollo, la integración, el aprendizaje y el bienestar de niños y jóvenes de Cartagena.
+                La Fundación Neder Horta nace de la pasión y trayectoria de quien le da su nombre: Néder Horta, beisbolista, scout y mánager cartagenero. Hoy el béisbol es el eje central con el que impulsamos el desarrollo deportivo, la disciplina y el bienestar de niños y jóvenes de Cartagena.
               </p>
               <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-                A través del béisbol, el fútbol, el baloncesto y el voleibol, acompañamos a cada participante para que crezca con disciplina, trabajo en equipo y confianza en sí mismo.
+                A través de procesos de formación en el diamante y el acompañamiento en valores, preparamos a cada participante para crecer con carácter, trabajo en equipo y confianza en sí mismo, complementando nuestra labor con semilleros en otras disciplinas.
               </p>
             </Reveal>
             <Reveal delay={100}>
@@ -95,7 +107,7 @@ export function About() {
             </Reveal>
             <Reveal delay={180}>
               <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-                {["Béisbol", "Fútbol", "Baloncesto", "Voleibol"].map((s) => (
+                {["Béisbol formativo", "Disciplina", "Valores", "Oportunidades"].map((s) => (
                   <li key={s} className="border-t-2 border-navy pt-3 font-display text-lg text-navy">{s}</li>
                 ))}
               </ul>
@@ -106,12 +118,12 @@ export function About() {
                   <span className="text-2xl">🏆</span>
                   <div>
                     <h3 className="font-display text-xl text-on-navy">Neder Horta: El hombre campeón</h3>
-                    <p className="text-xs text-on-navy-muted">Pelotero · Scout MLB · Mánager · Selección Colombia</p>
+                    <p className="text-xs text-on-navy-muted">Ligas Menores · Buscatalentos · Mánager · Colombia</p>
                   </div>
                 </div>
                 <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
                   {[
-                    { n: "14", label: "Años MLB", color: "bg-red text-primary-foreground" },
+                    { n: "14+", label: "Años scout", color: "bg-red text-primary-foreground" },
                     { n: "4", label: "Títulos", color: "bg-red text-primary-foreground" },
                     { n: "🥇", label: "Panam.", color: "bg-gold text-navy-deep" },
                     { n: "8", label: "Finales", color: "bg-gold text-navy-deep" },
@@ -135,12 +147,27 @@ export function About() {
   );
 }
 
-const PROGRAMS = [
-  { n: "01", emoji: "⚽", title: "Formación deportiva", text: "Entrenamiento en béisbol, fútbol, baloncesto y voleibol con enfoque en técnica, disciplina y juego limpio.", img: pBaseball },
-  { n: "02", emoji: "🏀", title: "Recreación y actividad física", text: "Espacios seguros para moverse, jugar y disfrutar del deporte como parte de una vida sana.", img: pBasket },
-  { n: "03", emoji: "🏆", title: "Habilidades y valores", text: "Liderazgo, respeto, trabajo en equipo y superación aprendidos dentro y fuera de la cancha.", img: pValues },
-  { n: "04", emoji: "🤝", title: "Inclusión y participación", text: "Un lugar para todos: niñas, niños y jóvenes participando sin importar su condición.", img: pVolley },
-  { n: "05", emoji: "📚", title: "Educación integral", text: "Acompañamiento escolar y formación personal que complementan el camino deportivo.", img: pEdu },
+const BASEBALL_PILLARS = [
+  {
+    n: "01",
+    title: "Formación y entrenamiento",
+    text: "Procesos de iniciación y desarrollo técnico en el diamante para niños y jóvenes, fortaleciendo fundamentos, constancia y juego limpio.",
+  },
+  {
+    n: "02",
+    title: "Talento, disciplina y valores",
+    text: "Formamos personas íntegras: respeto, liderazgo, trabajo en equipo y superación personal dentro y fuera del terreno de juego.",
+  },
+  {
+    n: "03",
+    title: "Acompañamiento e implementos",
+    text: "Guía cercana de entrenadores y gestión de implementos y espacios deportivos para que ningún niño se quede sin la oportunidad de practicar.",
+  },
+  {
+    n: "04",
+    title: "El legado de Néder Horta",
+    text: "La experiencia de toda una vida en el béisbol profesional y formativo puesta al servicio de las nuevas generaciones de Cartagena y Bolívar.",
+  },
 ];
 
 export function Programs() {
@@ -149,35 +176,104 @@ export function Programs() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal className="grid gap-8 lg:grid-cols-2 lg:items-end">
           <div>
-            <Eyebrow light>Áreas de impacto</Eyebrow>
-            <h2 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl">El deporte como <span className="text-red">punto de partida</span></h2>
+            <Eyebrow light>Programa principal</Eyebrow>
+            <h2 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl">
+              El béisbol como <span className="text-red">escuela de vida</span>
+            </h2>
           </div>
-          <p className="text-lg text-on-navy-muted">Estas son las áreas de enfoque con las que trabajamos el desarrollo de cada niño y joven. Su contenido se irá actualizando a medida que la fundación confirme sus programas oficiales.</p>
+          <p className="text-lg text-on-navy-muted">
+            Nuestro eje central es la formación de niños y jóvenes a través del béisbol: un camino de disciplina, acompañamiento y oportunidades reales de crecimiento personal.
+          </p>
         </Reveal>
-        <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
-          {PROGRAMS.map((p, i) => (
-            <Reveal key={p.n} delay={i * 80} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
-              <article className="group relative h-[26rem] overflow-hidden rounded-sm shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-                <img src={p.img} alt={p.title} loading="lazy" width={1024} height={1280} className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-110" />
-                <div className="absolute inset-0 bg-linear-to-t from-navy-deep via-navy-deep/50 to-transparent transition-all duration-300 group-hover:from-navy-deep/90" />
-                <span className="absolute right-5 top-4 font-display text-6xl text-outline transition-transform duration-300 group-hover:scale-110">{p.n}</span>
-                <div className="absolute inset-x-0 bottom-0 p-7">
-                  <span className="text-3xl transition-transform duration-300 group-hover:scale-125" aria-hidden>{p.emoji}</span>
-                  <h3 className="mt-3 font-display text-3xl transition-colors duration-300 group-hover:text-red">{p.title}</h3>
-                  <p className="mt-3 max-h-0 overflow-hidden text-on-navy-muted opacity-0 transition-all duration-500 group-hover:max-h-40 group-hover:opacity-100 max-lg:max-h-40 max-lg:opacity-100">{p.text}</p>
-                  <span className="mt-4 block h-1 w-12 bg-red transition-all duration-500 group-hover:w-full" />
-                </div>
-              </article>
+
+        {/* ── Programa principal: Béisbol ── */}
+        <div className="mt-14 grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+          <Reveal className="lg:col-span-5">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
+              <img
+                src={pBaseball}
+                alt="Entrenador acompañando a un niño en práctica de béisbol en Cartagena"
+                loading="lazy"
+                width={1024}
+                height={1280}
+                className="size-full object-cover object-top"
+              />
+              <div className="absolute inset-0 bg-linear-to-t from-navy-deep/85 via-transparent to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-6">
+                <span className="inline-block bg-red px-3 py-1 text-xs font-bold uppercase tracking-widest text-primary-foreground">
+                  Eje principal
+                </span>
+                <p className="mt-3 font-display text-3xl text-on-navy">Formación en béisbol</p>
+                <p className="mt-1 text-sm text-on-navy-muted">Disciplina · Talento · Valores</p>
+              </div>
+            </div>
+          </Reveal>
+
+          <div className="lg:col-span-7">
+            <div className="grid gap-6 sm:grid-cols-2">
+              {BASEBALL_PILLARS.map((item, i) => (
+                <Reveal key={item.n} delay={i * 80}>
+                  <article className="h-full border-t-2 border-red/70 bg-navy/45 p-6 transition-colors hover:bg-navy/75">
+                    <span className="font-display text-3xl text-gold">{item.n}</span>
+                    <h3 className="mt-3 font-display text-2xl text-on-navy">{item.title}</h3>
+                    <p className="mt-2.5 text-sm leading-relaxed text-on-navy-muted">{item.text}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal delay={280}>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  href={whatsappLink("Hola, quiero conocer más sobre la formación en béisbol de la Fundación Neder Horta.")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={btnRed}
+                >
+                  Conocer sobre inscripciones <ArrowRight className="size-5" />
+                </a>
+                <a href="#ayudar" className={btnGhost}>
+                  Apoyar con implementos
+                </a>
+              </div>
             </Reveal>
-          ))}
+          </div>
         </div>
+
+        {/* ── Bloque secundario discreto: Otros semilleros deportivos ── */}
+        <Reveal delay={150}>
+          <div className="mt-20 border-t border-on-navy/15 pt-12">
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+              <div className="max-w-2xl">
+                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
+                  El deporte también abre caminos
+                </p>
+                <h3 className="mt-2 font-display text-3xl text-on-navy sm:text-4xl">
+                  Otros semilleros deportivos
+                </h3>
+                <p className="mt-3 text-base leading-relaxed text-on-navy-muted">
+                  Conservando la esencia multideportiva de nuestro escudo, la fundación también acompaña semilleros complementarios como espacios de recreación, inclusión y formación en valores para niños y jóvenes.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                {["Fútbol", "Baloncesto", "Voleibol"].map((sport) => (
+                  <span
+                    key={sport}
+                    className="rounded-sm border border-on-navy/20 bg-navy/40 px-4 py-2 text-xs font-bold uppercase tracking-widest text-on-navy-muted"
+                  >
+                    {sport}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
 }
 
 const ACTIVITIES = [
-  { tag: "Inscripciones", date: "Afiliaciones abiertas", title: "¡Inscribe a tu hijo hoy!", text: "Abrimos cupos para béisbol, fútbol, baloncesto y voleibol. Cupos limitados: únete a la familia FUNDEHA.", img: flyerAfiliaciones, msg: "Hola, quiero inscribir a mi hijo/a en la Fundación Neder Horta." },
+  { tag: "Inscripciones", date: "Afiliaciones abiertas", title: "¡Inscribe a tu hijo hoy!", text: "Abrimos cupos principalmente en béisbol, junto a nuestros semilleros deportivos. Únete a la familia FUNDEHA.", img: flyerAfiliaciones, msg: "Hola, quiero inscribir a mi hijo/a en la Fundación Neder Horta." },
   { tag: "Jornada solidaria", date: "Navidad", title: "Jornada Navideña: ¡Regalemos sonrisas!", text: "Una jornada para entregar regalos a nuestros niños. Únete, dona un regalo y haz feliz a un niño esta Navidad.", img: flyerNavidad, msg: "Hola, quiero donar un regalo para la Jornada Navideña." },
   { tag: "Encuentro comunitario", date: "7 de diciembre", title: "Día de Velitas", text: "Celebramos en comunidad una de las tradiciones más queridas, junto a las familias de la fundación.", img: flyerVelitas, msg: "Hola, quiero más información sobre el Día de Velitas." },
   { tag: "Campaña", date: "Todo el año", title: "¡Gracias por donar!", text: "Cada aporte se convierte en implementos, actividades y oportunidades. Tu ayuda cambia vidas.", img: flyerDonar, msg: "Hola, quiero hacer una donación a la Fundación Neder Horta." },
@@ -238,24 +334,76 @@ export function Activities() {
 
 export function GallerySection() {
   const items = [
-    { src: hero, alt: "Niños jugando fútbol", caption: "Fútbol en comunidad", className: "col-span-2 row-span-2" },
-    { src: nederBolivar, alt: "Neder Horta con el uniforme de Bolívar", caption: "Neder Horta · Bolívar", className: "row-span-2" },
-    { src: pBaseball, alt: "Entrenamiento de béisbol", caption: "Béisbol" },
-    { src: pBasket, alt: "Baloncesto al atardecer", caption: "Baloncesto" },
-    { src: flyerNavidad, alt: "Flyer Jornada Navideña", caption: "Jornada navideña" },
-    { src: pValues, alt: "Equipo unido", caption: "Trabajo en equipo", className: "col-span-2" },
-    { src: pVolley, alt: "Voleibol en arena", caption: "Voleibol" },
-    { src: pEdu, alt: "Apoyo escolar", caption: "Educación" },
-    { src: flyerFundacion, alt: "Banner Fundación Neder Horta", caption: "Educación, deporte e inclusión", className: "col-span-2" },
+    { src: gPanamCampeones, alt: "Selección Colombia campeona en torneo Panamericano Sub-23", caption: "Campeones Panam Sub-23 · Colombia", className: "col-span-2 row-span-2", imgClassName: "object-center" },
+    { src: gAstrosCard, alt: "Tarjeta de colección de Néder Horta con Auburn Astros en Ligas Menores", caption: "Auburn Astros · Ligas Menores", className: "row-span-2", imgClassName: "object-top" },
+    { src: gTigresAbrazo, alt: "Néder Horta abrazando a un jugador con uniforme de Tigres de Cartagena", caption: "Tigres de Cartagena", imgClassName: "object-top" },
+    { src: gDeportista2021, alt: "Reconocimiento Deportista del Año 2021 ACORD", caption: "Deportista del Año 2021", imgClassName: "object-[center_15%]" },
+    { src: gAnilloCardinals, alt: "Anillo conmemorativo de béisbol en la trayectoria de Néder Horta", caption: "Reconocimientos del béisbol", imgClassName: "object-center" },
+    { src: gAnilloAstros, alt: "Anillo conmemorativo de béisbol conservado como recuerdo profesional", caption: "Anillos y recuerdos especiales", imgClassName: "object-center" },
+    { src: gAnillosHorta, alt: "Dos anillos conmemorativos de béisbol con el apellido Horta", caption: "Recuerdos de una trayectoria", className: "col-span-2", imgClassName: "object-center" },
+    { src: gAnilloDetalle, alt: "Vista lateral de anillo conmemorativo con el apellido Horta grabado", caption: "Momentos que permanecen", className: "col-span-2", imgClassName: "object-center" },
+    { src: gBolivarEquipo, alt: "Selección Bolívar posando con su bandera en el terreno de juego", caption: "Selección Bolívar", className: "col-span-2", imgClassName: "object-center" },
+    { src: gWbscMexico, alt: "Ceremonia de premiación Mundial Sub-23 WBSC en México", caption: "Mundial Sub-23 · México", className: "col-span-2", imgClassName: "object-[center_20%]" },
+    { src: gColombiaEmocion, alt: "Momento emotivo con la Selección Colombia en el terreno", caption: "Pasión por Colombia", className: "col-span-2", imgClassName: "object-[center_20%]" },
+    { src: gPremiosAltius, alt: "Néder Horta en los Premios Altius 2023 del Comité Olímpico Colombiano", caption: "Premios Altius 2023", className: "row-span-2", imgClassName: "object-top" },
+    { src: gBolivarJoven, alt: "Néder Horta junto a un joven pelotero con uniforme de Bolívar", caption: "Formando nuevas generaciones", className: "row-span-2", imgClassName: "object-top" },
+    { src: gTigresCampo, alt: "Néder Horta caminando en el estadio con uniforme de Tigres de Cartagena", caption: "En el diamante · Tigres", imgClassName: "object-top" },
+    { src: gTigresHimno, alt: "Néder Horta con uniforme de Tigres de Cartagena sosteniendo su gorra", caption: "Respeto y compromiso", imgClassName: "object-top" },
+    { src: gHorta33, alt: "Néder Horta señalando su camiseta número 33", caption: "Camiseta #33", imgClassName: "object-[center_25%]" },
+    { src: gEquipoInicios, alt: "Fotografía histórica de equipo juvenil de béisbol en el terreno", caption: "Recuerdos en el terreno", imgClassName: "object-center" },
   ];
   return (
     <section id="galeria" className="bg-muted py-24 lg:py-36">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <Reveal>
-          <Eyebrow>Galería</Eyebrow>
-          <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">Momentos que <span className="text-red">nos inspiran</span></h2>
+        <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <Eyebrow>Galería de recuerdos</Eyebrow>
+            <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">
+              Trayectoria real en <span className="text-red">el diamante</span>
+            </h2>
+          </div>
+          <p className="max-w-md text-base text-muted-foreground">
+            Fotografías reales de campeonatos, reconocimientos y momentos que reflejan una vida dedicada al béisbol. Selecciona cualquier imagen para ampliarla.
+          </p>
         </Reveal>
+
         <Reveal className="mt-12"><Gallery items={items} /></Reveal>
+
+        {/* ── Mención especial en memoria del antiguo batboy ── */}
+        <Reveal delay={120}>
+          <article className="mt-16 overflow-hidden rounded-sm bg-navy-deep text-on-navy shadow-xl">
+            <div className="h-1 w-full bg-linear-to-r from-gold/60 via-gold to-gold/60" />
+            <div className="grid items-center gap-8 p-7 sm:p-12 lg:grid-cols-12 lg:gap-12">
+              <div className="lg:col-span-5">
+                <div className="mx-auto max-w-sm overflow-hidden rounded-sm border border-gold/30 shadow-2xl">
+                  <img
+                    src={mencionBatboy}
+                    alt="Néder Horta junto a su antiguo batboy y compañero de camino en el terreno de béisbol"
+                    loading="lazy"
+                    className="aspect-[3/4] w-full object-cover object-top"
+                  />
+                </div>
+              </div>
+              <div className="lg:col-span-7">
+                <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-gold">
+                  <Heart className="size-4 text-gold" aria-hidden /> Mención especial · En memoria
+                </p>
+                <h3 className="mt-4 font-display text-3xl text-on-navy sm:text-5xl">
+                  Un compañero que permanece en el corazón
+                </h3>
+                <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-on-navy-muted">
+                  Antiguo batboy · Compañero de muchas jornadas
+                </p>
+                <blockquote className="mt-6 border-l-2 border-gold/60 pl-5 text-lg leading-relaxed text-on-navy/90 italic sm:text-xl">
+                  “Hay personas que se vuelven parte de nuestra historia para siempre. Durante muchos años estuvo acompañando a Néder en su camino por el béisbol, compartiendo entrenamientos, jornadas y recuerdos que hoy permanecen intactos. Su presencia, su lealtad y su cariño siguen vivos en cada paso de esta fundación.”
+                </blockquote>
+                <p className="mt-5 text-sm text-on-navy-muted">
+                  Con gratitud y respeto por una amistad que trascendió el diamante.
+                </p>
+              </div>
+            </div>
+          </article>
+        </Reveal>
       </div>
     </section>
   );

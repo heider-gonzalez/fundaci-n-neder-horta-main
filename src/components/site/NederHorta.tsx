@@ -28,46 +28,46 @@ interface Era {
 const ERAS: Era[] = [
   {
     num: "01",
-    label: "Pelotero",
+    label: "Etapa 1 · Jugador (Ligas Menores)",
     color: "bg-gold text-navy-deep",
     icon: <span className="text-2xl">⚾</span>,
-    title: "New York Yankees → Houston Astros",
+    title: "Ligas Menores en Estados Unidos",
     items: [
-      "Firmado como agente libre internacional por los New York Yankees",
-      "Cambiado a Houston Astros el 15 de sept. de 1985 en el trato por Joe Niekro",
-      "3 temporadas en Ligas Menores (1985–1988): Gulf Coast, Asheville & Auburn",
+      "Firmado como agente libre internacional por la organización de los New York Yankees",
+      "Cambiado a la organización de los Houston Astros el 15 de sept. de 1985",
+      "3 temporadas en Ligas Menores (1985–1988): Gulf Coast, Asheville y Auburn",
       "Shortstop y Segunda Base · batea y tira a la derecha",
     ],
   },
   {
     num: "02",
-    label: "Scout MLB",
+    label: "Etapa 2 · Scout / Buscatalentos",
     color: "bg-red text-primary-foreground",
     icon: <Star className="size-6" />,
-    title: "14 años descubriendo talento",
+    title: "Evaluando y descubriendo talento",
     items: [
-      "Scout de los Indios de Cleveland · 4 años",
-      "Scout de los Cardenales de San Luis · 10 años",
-      "Buscó peloteros en Colombia y el Caribe durante 14 temporadas",
-      "Su ojo formó la base del talento que llegaría a las Grandes Ligas",
+      "Buscatalentos de los Indios de Cleveland (4 años)",
+      "Buscatalentos de los Cardenales de San Luis (10 años)",
+      "Labor como scout con los Astros de Houston (Houston Astros)",
+      "Trayectoria buscando y formando peloteros en Colombia y el Caribe",
     ],
   },
   {
     num: "03",
-    label: "Mánager",
+    label: "Etapa 3 · Mánager y formador",
     color: "bg-navy text-on-navy",
     icon: <Trophy className="size-6" />,
     title: "El más ganador de Colombia",
     items: [
       "4 títulos en 8 finales disputadas · etiqueta de ganador",
       "Tigres de Cartagena: 3 títulos consecutivos (2004–2007)",
-      "Toros de Sincelejo: campeón 4 feb. 2012 · Mánager del Año",
-      "2026: llevó a Caimanes a la final de la Serie de las Américas",
+      "Toros de Sincelejo: campeón 4 feb. 2012 · Mánager del Año (2011–2012)",
+      "Trayectoria continua en 2013, 2014, 2015, 2016 y 2017 (Caimanes de Barranquilla, 2017) y final Serie de las Américas 2026",
     ],
   },
   {
     num: "04",
-    label: "Colombia",
+    label: "Selección Colombia y Bolívar",
     color: "bg-gold text-navy-deep",
     icon: <FlagCO className="size-7" />,
     title: "Oro en los Juegos Panamericanos 2023",
@@ -82,9 +82,9 @@ const ERAS: Era[] = [
 
 // ─── Stats hero ───────────────────────────────────────────────────────
 const STATS = [
-  { value: "14", label: "Años en MLB", sub: "Scout profesional" },
-  { value: "4", label: "Títulos", sub: "Liga Colombiana" },
-  { value: "8", label: "Finales", sub: "Disputadas" },
+  { value: "1964", label: "Cartagena", sub: "Año de nacimiento" },
+  { value: "14+", label: "Años de scout", sub: "Buscatalentos profesional" },
+  { value: "4", label: "Títulos", sub: "4 de 8 finales ganadas" },
   { value: "🥇", label: "Panamericanos", sub: "Chile 2023" },
 ];
 
@@ -117,8 +117,9 @@ export function NederHortaSection() {
               <span className="text-red">Horta</span>
             </h2>
             <p className="mt-5 max-w-xl text-xl text-on-navy-muted leading-relaxed">
-              Cartagena, 1967. Pelotero de Grandes Ligas, scout profesional,
-              mánager campeón y ahora el motor de la fundación que lleva su nombre.
+              Nacido en Cartagena en 1964. Pelotero profesional en Ligas Menores,
+              buscatalentos de béisbol, mánager campeón y hoy el motor de la fundación
+              que forma nuevas generaciones.
             </p>
 
             {/* Quote */}
@@ -153,8 +154,8 @@ export function NederHortaSection() {
             Cuatro eras, <span className="text-red">un solo campeón</span>
           </h3>
           <p className="mt-5 max-w-2xl text-lg text-on-navy-muted">
-            Pocos pueden presumir de haber conquistado las Grandes Ligas como pelotero,
-            como ojo cazatalento y como estratega. Neder Horta lo hizo todo.
+            De las Ligas Menores en Estados Unidos a su labor como buscatalentos y su etapa como
+            mánager y formador en Colombia: una vida entera dedicada al diamante.
           </p>
         </Reveal>
 
@@ -291,10 +292,17 @@ export function NederHortaSection() {
               },
               {
                 icon: "⭐",
-                title: "14 años en MLB",
-                sub: "Indians + Cardinals",
-                years: "Scout profesional",
+                title: "Buscatalentos",
+                sub: "Cleveland · San Luis · Houston",
+                years: "Scout profesional de béisbol",
                 color: "border-red",
+              },
+              {
+                icon: "⚾",
+                title: "2013 – 2017",
+                sub: "Trayectoria profesional y formativa",
+                years: "Incluyendo dirección de Caimanes (2017)",
+                color: "border-gold",
               },
               {
                 icon: "🥉",

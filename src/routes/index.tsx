@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/site/Navbar";
 import { About, Activities, BackToTop, Contact, Footer, GallerySection, Help, Hero, Programs, WhatsAppFloat, NederHortaSection } from "@/components/site/Sections";
 
-const TITLE = "Fundación Neder Horta — Educación, deporte e inclusión | Cartagena";
-const DESC = "Fundación de Cartagena que usa el deporte para transformar vidas: formación en béisbol, fútbol, baloncesto y voleibol, educación e inclusión para niños y jóvenes.";
+const TITLE = "Fundación Neder Horta — Béisbol, formación y oportunidades | Cartagena";
+const DESC = "Fundación de Cartagena enfocada en el béisbol como eje de formación para niños y jóvenes, junto a semilleros deportivos, valores y el legado de Néder Horta.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
