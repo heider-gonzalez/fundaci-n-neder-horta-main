@@ -27,7 +27,7 @@ import mencionBatboy from "@/assets/mencion-batboy.jpg";
 import { Eyebrow, Reveal } from "./Reveal";
 import { Gallery } from "./Gallery";
 import { ContactForm } from "./ContactForm";
-import { ADDRESS, EMAIL, LEGAL_NAME, MAPS_URL, NAV, NIT, SOCIALS, WHATSAPP_DISPLAY, WHATSAPP_SECONDARY_DISPLAY, WHATSAPP_SECONDARY_NUMBER, whatsappLink } from "./data";
+import { ADDRESS, EMAIL, LEGAL_NAME, MAPS_URL, NAV, NIT, SOCIALS, WHATSAPP_DISPLAY, whatsappLink } from "./data";
 import { useEffect, useState } from "react";
 
 const btnRed = "inline-flex items-center justify-center gap-2 rounded-sm bg-red px-7 py-4 font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-10px_var(--red)]";
@@ -93,7 +93,7 @@ export function About() {
                 La Fundación Neder Horta nace de la pasión y trayectoria de quien le da su nombre: Néder Horta, beisbolista, scout y mánager cartagenero. Hoy el béisbol es el eje central con el que impulsamos el desarrollo deportivo, la disciplina y el bienestar de niños y jóvenes de Cartagena.
               </p>
               <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-                A través de procesos de formación en el diamante y el acompañamiento en valores, preparamos a cada participante para crecer con carácter, trabajo en equipo y confianza en sí mismo, complementando nuestra labor con semilleros en otras disciplinas.
+                A través de procesos de formación en el diamante y el acompañamiento en valores, preparamos a cada participante para crecer con carácter, trabajo en equipo y confianza en sí mismo.
               </p>
             </Reveal>
             <Reveal delay={100}>
@@ -236,25 +236,6 @@ export function Programs() {
             </Reveal>
           </div>
         </div>
-
-        {/* ── Bloque secundario discreto: Otros semilleros deportivos ── */}
-        <Reveal delay={150}>
-          <div className="mt-20 border-t border-on-navy/15 pt-12">
-            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
-              <div className="max-w-2xl">
-                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
-                  Educación, deporte e inclusión social
-                </p>
-                <h3 className="mt-2 font-display text-3xl text-on-navy sm:text-4xl">
-                  Otros semilleros deportivos
-                </h3>
-                <p className="mt-3 text-base leading-relaxed text-on-navy-muted">
-                  Conservando la esencia multideportiva de nuestro escudo, la fundación también acompaña semilleros complementarios como espacios de recreación, inclusión y formación en valores para niños y jóvenes.
-                </p>
-              </div>
-            </div>
-          </div>
-        </Reveal>
       </div>
     </section>
   );
@@ -264,7 +245,7 @@ const AFFILIATIONS = {
   tag: "Afiliaciones abiertas",
   date: "Cupos limitados",
   title: "¡Inscribe a tu hijo hoy!",
-  text: "Únete a la familia FUNDEHA en nuestro semillero principal de béisbol: educación, deporte e inclusión para niños y jóvenes de Cartagena.",
+  text: "Únete a la familia Fundación Néder Horta en nuestro semillero principal de béisbol: educación, deporte e inclusión para niños y jóvenes de Cartagena.",
   img: flyerAfiliaciones,
   msg: "Hola, quiero información sobre afiliaciones e inscripciones en la Fundación Neder Horta.",
 };
@@ -446,12 +427,6 @@ export function Contact() {
               </a>
             </li>
             <li>
-              <a href={whatsappLink(undefined, WHATSAPP_SECONDARY_NUMBER)} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4">
-                <span className="inline-flex size-12 shrink-0 items-center justify-center bg-navy text-on-navy transition group-hover:bg-red"><MessageCircle /></span>
-                <span><span className="block text-sm uppercase tracking-widest text-muted-foreground">WhatsApp</span><span className="font-display text-3xl text-navy">{WHATSAPP_SECONDARY_DISPLAY}</span></span>
-              </a>
-            </li>
-            <li>
               <a href={`mailto:${EMAIL}`} className="group flex items-start gap-4">
                 <span className="inline-flex size-12 shrink-0 items-center justify-center bg-navy text-on-navy transition group-hover:bg-red"><Mail /></span>
                 <span><span className="block text-sm uppercase tracking-widest text-muted-foreground">Correo electrónico</span><span className="break-all text-base font-semibold text-navy transition-colors group-hover:text-red sm:text-lg">{EMAIL}</span></span>
@@ -517,7 +492,6 @@ export function Footer() {
           <p className="font-display text-xl text-red">Contacto</p>
           <ul className="mt-4 space-y-3 text-on-navy-muted">
             <li><a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="hover:text-on-navy">WhatsApp: {WHATSAPP_DISPLAY}</a></li>
-            <li><a href={whatsappLink(undefined, WHATSAPP_SECONDARY_NUMBER)} target="_blank" rel="noopener noreferrer" className="hover:text-on-navy">WhatsApp: {WHATSAPP_SECONDARY_DISPLAY}</a></li>
             <li><a href={`mailto:${EMAIL}`} className="break-all hover:text-on-navy">{EMAIL}</a></li>
             <li>{ADDRESS}</li>
             <li className="flex flex-wrap items-center gap-4 pt-2">
@@ -537,7 +511,7 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-on-navy/10 py-6 text-center text-sm text-on-navy-muted">© {new Date().getFullYear()} Fundación Neder Horta (FUNDEHA). Todos los derechos reservados.</div>
+      <div className="border-t border-on-navy/10 py-6 text-center text-sm text-on-navy-muted">© {new Date().getFullYear()} Fundación Néder Horta. Todos los derechos reservados.</div>
     </footer>
   );
 }
