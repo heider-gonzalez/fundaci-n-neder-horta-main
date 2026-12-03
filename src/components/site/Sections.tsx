@@ -2,7 +2,7 @@ import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Heart, Instagram, Mail
 export { NederHortaSection } from "./NederHorta";
 import hero from "@/assets/hero-baseball.jpg";
 import pBaseball from "@/assets/program-baseball.jpg";
-import logo from "@/assets/fundeha-logo.png";
+import logo from "@/assets/fundeha-logo.jpg";
 import nederBateo from "@/assets/neder-astros-full.jpg";
 import flyerVelitas from "@/assets/flyer-velitas.png";
 import flyerAfiliaciones from "@/assets/flyer-afiliaciones.jpg";
@@ -496,7 +496,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-5 pb-16 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="lg:col-span-2">
           <div className="flex items-center gap-4">
-            <img src={logo} alt="Logo Fundación Neder Horta" loading="lazy" width={88} height={88} className="size-22 object-contain" />
+            <img src={logo} alt="Logo Fundación Neder Horta" loading="lazy" width={88} height={88} className="size-22 rounded-sm object-contain" />
             <div>
               <p className="font-display text-3xl">Fundación Neder Horta</p>
               <p className="mt-1 text-gold">Educación, deporte e inclusión</p>

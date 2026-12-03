@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/fundeha-logo.png";
+import logo from "@/assets/fundeha-logo.jpg";
 import { NAV, whatsappLink } from "./data";
 import { cn } from "@/lib/utils";
 
@@ -23,7 +23,7 @@ export function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-5 lg:px-8" aria-label="Principal">
         <a href="#inicio" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Logo Fundación Neder Horta" width={44} height={44} className="size-11 object-contain drop-shadow" />
+          <img src={logo} alt="Logo Fundación Neder Horta" width={44} height={44} className="size-11 rounded-sm object-contain drop-shadow" />
           <span className="hidden whitespace-nowrap text-on-navy sm:block">
             <span className="block font-display text-xs leading-none tracking-wider">Fundación</span>
             <span className="block font-display text-sm leading-tight text-red">Neder Horta</span>
