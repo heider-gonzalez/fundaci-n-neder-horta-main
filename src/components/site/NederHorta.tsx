@@ -362,10 +362,10 @@ export function NederHortaSection() {
 
             <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <a
-                href="#ayudar"
+                href="#actividades"
                 className="inline-flex items-center gap-2 rounded-sm bg-red px-8 py-4 font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-10px_var(--red)]"
               >
-                Apoya la fundación <ChevronRight className="size-5" />
+                Afiliaciones abiertas <ChevronRight className="size-5" />
               </a>
               <a
                 href="#contacto"

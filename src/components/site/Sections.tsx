@@ -1,13 +1,11 @@
-import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Gift, HandHeart, Handshake, Heart, MapPin, MessageCircle, Package, Users } from "lucide-react";
+import { ArrowRight, ArrowUp, ArrowUpRight, CalendarDays, Heart, Instagram, Mail, MapPin, MessageCircle } from "lucide-react";
 export { NederHortaSection } from "./NederHorta";
 import hero from "@/assets/hero-baseball.jpg";
 import pBaseball from "@/assets/program-baseball.jpg";
 import logo from "@/assets/fundeha-logo.png";
 import nederBateo from "@/assets/neder-astros-full.jpg";
-import flyerNavidad from "@/assets/flyer-navidad.webp";
 import flyerVelitas from "@/assets/flyer-velitas.png";
-import flyerAfiliaciones from "@/assets/flyer-afiliaciones.png";
-import flyerDonar from "@/assets/flyer-donar.webp";
+import flyerAfiliaciones from "@/assets/flyer-afiliaciones.jpg";
 import gEquipoInicios from "@/assets/galeria-equipo-inicios.jpg";
 import gAstrosCard from "@/assets/galeria-astros-card.jpg";
 import gHorta33 from "@/assets/galeria-horta-33.jpg";
@@ -29,7 +27,7 @@ import mencionBatboy from "@/assets/mencion-batboy.jpg";
 import { Eyebrow, Reveal } from "./Reveal";
 import { Gallery } from "./Gallery";
 import { ContactForm } from "./ContactForm";
-import { ADDRESS, MAPS_URL, NAV, SOCIALS, WHATSAPP_DISPLAY, whatsappLink } from "./data";
+import { ADDRESS, EMAIL, LEGAL_NAME, MAPS_URL, NAV, NIT, SOCIALS, WHATSAPP_DISPLAY, WHATSAPP_SECONDARY_DISPLAY, WHATSAPP_SECONDARY_NUMBER, whatsappLink } from "./data";
 import { useEffect, useState } from "react";
 
 const btnRed = "inline-flex items-center justify-center gap-2 rounded-sm bg-red px-7 py-4 font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-10px_var(--red)]";
@@ -44,17 +42,17 @@ export function Hero() {
       <span aria-hidden className="pointer-events-none absolute -right-6 top-20 font-display text-[16rem] text-outline md:text-[26rem]">33</span>
       <div className="mx-auto w-full max-w-7xl px-5 pb-20 pt-32 lg:px-8 lg:pb-28">
         <Reveal>
-          <Eyebrow light>Cartagena · Béisbol y formación</Eyebrow>
+          <Eyebrow light>Cartagena · Educación, deporte e inclusión</Eyebrow>
           <h1 className="mt-6 max-w-4xl font-display text-5xl sm:text-7xl lg:text-8xl">
             El béisbol <span className="text-red">transforma</span> vidas.
             <span className="mt-2 block text-3xl sm:text-5xl lg:text-6xl">Formando talento, disciplina y futuro.</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg text-on-navy-muted sm:text-xl">
-            Acompañamos el desarrollo de niños y jóvenes en Cartagena a través del béisbol, la disciplina y los valores, inspirados en el legado de Néder Horta.
+            Impulsamos la educación, la inclusión social y la formación deportiva de niños y jóvenes en Cartagena a través de semilleros de béisbol, inspirados en el legado de Néder Horta.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-            <a href="#nosotros" className={btnRed}>Conoce nuestra fundación <ArrowRight className="size-5" /></a>
-            <a href="#ayudar" className={btnGhost}>Quiero ayudar</a>
+            <a href="#actividades" className={btnRed}>Afiliaciones abiertas <ArrowRight className="size-5" /></a>
+            <a href="#nosotros" className={btnGhost}>Conoce nuestra fundación</a>
           </div>
         </Reveal>
       </div>
@@ -176,13 +174,13 @@ export function Programs() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal className="grid gap-8 lg:grid-cols-2 lg:items-end">
           <div>
-            <Eyebrow light>Programa principal</Eyebrow>
+            <Eyebrow light>Semilleros deportivos</Eyebrow>
             <h2 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl">
               El béisbol como <span className="text-red">escuela de vida</span>
             </h2>
           </div>
           <p className="text-lg text-on-navy-muted">
-            Nuestro eje central es la formación de niños y jóvenes a través del béisbol: un camino de disciplina, acompañamiento y oportunidades reales de crecimiento personal.
+            Nuestros semilleros deportivos tienen al béisbol como actividad principal: un espacio de educación, inclusión social, disciplina y oportunidades para niños y jóvenes.
           </p>
         </Reveal>
 
@@ -231,8 +229,8 @@ export function Programs() {
                 >
                   Conocer sobre inscripciones <ArrowRight className="size-5" />
                 </a>
-                <a href="#ayudar" className={btnGhost}>
-                  Apoyar con implementos
+                <a href="#contacto" className={btnGhost}>
+                  Contáctanos
                 </a>
               </div>
             </Reveal>
@@ -245,7 +243,7 @@ export function Programs() {
             <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
               <div className="max-w-2xl">
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
-                  El deporte también abre caminos
+                  Educación, deporte e inclusión social
                 </p>
                 <h3 className="mt-2 font-display text-3xl text-on-navy sm:text-4xl">
                   Otros semilleros deportivos
@@ -253,16 +251,6 @@ export function Programs() {
                 <p className="mt-3 text-base leading-relaxed text-on-navy-muted">
                   Conservando la esencia multideportiva de nuestro escudo, la fundación también acompaña semilleros complementarios como espacios de recreación, inclusión y formación en valores para niños y jóvenes.
                 </p>
-              </div>
-              <div className="flex flex-wrap gap-3">
-                {["Fútbol", "Baloncesto", "Voleibol"].map((sport) => (
-                  <span
-                    key={sport}
-                    className="rounded-sm border border-on-navy/20 bg-navy/40 px-4 py-2 text-xs font-bold uppercase tracking-widest text-on-navy-muted"
-                  >
-                    {sport}
-                  </span>
-                ))}
               </div>
             </div>
           </div>
@@ -272,61 +260,94 @@ export function Programs() {
   );
 }
 
-const ACTIVITIES = [
-  { tag: "Inscripciones", date: "Afiliaciones abiertas", title: "¡Inscribe a tu hijo hoy!", text: "Abrimos cupos principalmente en béisbol, junto a nuestros semilleros deportivos. Únete a la familia FUNDEHA.", img: flyerAfiliaciones, msg: "Hola, quiero inscribir a mi hijo/a en la Fundación Neder Horta." },
-  { tag: "Jornada solidaria", date: "Navidad", title: "Jornada Navideña: ¡Regalemos sonrisas!", text: "Una jornada para entregar regalos a nuestros niños. Únete, dona un regalo y haz feliz a un niño esta Navidad.", img: flyerNavidad, msg: "Hola, quiero donar un regalo para la Jornada Navideña." },
-  { tag: "Encuentro comunitario", date: "7 de diciembre", title: "Día de Velitas", text: "Celebramos en comunidad una de las tradiciones más queridas, junto a las familias de la fundación.", img: flyerVelitas, msg: "Hola, quiero más información sobre el Día de Velitas." },
-  { tag: "Campaña", date: "Todo el año", title: "¡Gracias por donar!", text: "Cada aporte se convierte en implementos, actividades y oportunidades. Tu ayuda cambia vidas.", img: flyerDonar, msg: "Hola, quiero hacer una donación a la Fundación Neder Horta." },
-];
+const AFFILIATIONS = {
+  tag: "Afiliaciones abiertas",
+  date: "Cupos limitados",
+  title: "¡Inscribe a tu hijo hoy!",
+  text: "Únete a la familia FUNDEHA en nuestro semillero principal de béisbol: educación, deporte e inclusión para niños y jóvenes de Cartagena.",
+  img: flyerAfiliaciones,
+  msg: "Hola, quiero información sobre afiliaciones e inscripciones en la Fundación Neder Horta.",
+};
+
+const SPECIAL_POST = {
+  tag: "Publicación especial",
+  date: "7 de diciembre",
+  title: "Día de Velitas",
+  text: "Celebramos en comunidad una de las tradiciones más queridas, junto a las familias de la fundación.",
+  img: flyerVelitas,
+  msg: "Hola, quiero más información sobre el Día de Velitas.",
+};
 
 export function Activities() {
-  const [first, ...rest] = ACTIVITIES;
   return (
     <section id="actividades" className="bg-background py-24 lg:py-36">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
-            <Eyebrow>Actividades y eventos</Eyebrow>
-            <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">Lo que vivimos <span className="text-red">en comunidad</span></h2>
+            <Eyebrow>Afiliaciones y actividades</Eyebrow>
+            <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">
+              Únete a nuestra <span className="text-red">familia</span>
+            </h2>
           </div>
-          <a href={whatsappLink("Hola, quiero conocer las próximas actividades de la fundación.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy hover:text-red">
-            Próximas actividades <ArrowUpRight className="size-5" />
+          <a href={whatsappLink(AFFILIATIONS.msg)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy hover:text-red">
+            Consultar inscripciones <ArrowUpRight className="size-5" />
           </a>
         </Reveal>
-        {first && (
-          <Reveal className="mt-14">
-            <article className="grid overflow-hidden rounded-sm bg-navy text-on-navy lg:grid-cols-2">
-              <img src={first.img} alt={first.title} loading="lazy" className="aspect-square size-full object-cover" />
-              <div className="flex flex-col justify-center p-8 sm:p-12">
-                <span className="w-fit bg-red px-3 py-1 text-xs font-bold uppercase tracking-widest">{first.tag}</span>
-                <p className="mt-6 flex items-center gap-2 text-gold"><CalendarDays className="size-4" /> {first.date}</p>
-                <h3 className="mt-3 font-display text-4xl sm:text-5xl">{first.title}</h3>
-                <p className="mt-5 text-lg text-on-navy-muted">{first.text}</p>
-                <a href={whatsappLink(first.msg)} target="_blank" rel="noopener noreferrer" className={`${btnRed} mt-8 w-fit`}>Conocer más <ArrowRight className="size-5" /></a>
+
+        {/* ── Destacado principal: Afiliaciones Abiertas ── */}
+        <Reveal className="mt-14">
+          <article className="grid overflow-hidden rounded-sm bg-navy text-on-navy shadow-xl lg:grid-cols-12">
+            <div className="bg-card lg:col-span-6">
+              <img
+                src={AFFILIATIONS.img}
+                alt="Afiliaciones abiertas Fundación Néder Horta — Béisbol, educación, deporte e inclusión"
+                loading="lazy"
+                className="aspect-square size-full object-contain"
+              />
+            </div>
+            <div className="flex flex-col justify-center p-8 sm:p-12 lg:col-span-6">
+              <span className="w-fit bg-red px-3 py-1 text-xs font-bold uppercase tracking-widest">{AFFILIATIONS.tag}</span>
+              <p className="mt-6 flex items-center gap-2 text-gold"><CalendarDays className="size-4" /> {AFFILIATIONS.date}</p>
+              <h3 className="mt-3 font-display text-4xl sm:text-5xl">{AFFILIATIONS.title}</h3>
+              <p className="mt-5 text-lg leading-relaxed text-on-navy-muted">{AFFILIATIONS.text}</p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a href={whatsappLink(AFFILIATIONS.msg)} target="_blank" rel="noopener noreferrer" className={btnRed}>
+                  Solicitar afiliación <ArrowRight className="size-5" />
+                </a>
               </div>
-            </article>
-          </Reveal>
-        )}
-        <div className="mt-6 grid gap-6 md:grid-cols-3">
-          {rest.map((a, i) => (
-            <Reveal key={a.title} delay={i * 100}>
-              <article className="group h-full border-b-4 border-navy bg-card transition-all duration-300 hover:-translate-y-2 hover:border-red hover:shadow-xl">
-                <div className="overflow-hidden"><img src={a.img} alt={a.title} loading="lazy" className="aspect-square w-full object-cover transition duration-700 group-hover:scale-105" /></div>
-                <div className="p-6">
-                  <div className="flex items-center justify-between text-xs font-bold uppercase tracking-widest">
-                    <span className="text-red transition-colors duration-300 group-hover:scale-110">{a.tag}</span>
-                    <span className="text-muted-foreground">{a.date}</span>
-                  </div>
-                  <h3 className="mt-3 font-display text-3xl text-navy transition-colors duration-300 group-hover:text-red">{a.title}</h3>
-                  <p className="mt-3 text-muted-foreground">{a.text}</p>
-                  <a href={whatsappLink(a.msg)} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy transition-all duration-300 group-hover:text-red group-hover:translate-x-1">
-                    Conocer más <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </a>
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </div>
+            </div>
+          </article>
+        </Reveal>
+
+        {/* ── Publicación especial / contenido temporal ── */}
+        <Reveal delay={100} className="mt-10">
+          <article className="grid items-center overflow-hidden rounded-sm border border-navy/10 bg-card shadow-sm md:grid-cols-12">
+            <div className="bg-muted md:col-span-4">
+              <img
+                src={SPECIAL_POST.img}
+                alt={SPECIAL_POST.title}
+                loading="lazy"
+                className="aspect-square w-full object-contain"
+              />
+            </div>
+            <div className="p-7 sm:p-10 md:col-span-8">
+              <div className="flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-widest">
+                <span className="text-red">{SPECIAL_POST.tag}</span>
+                <span className="text-muted-foreground">· {SPECIAL_POST.date}</span>
+              </div>
+              <h3 className="mt-3 font-display text-3xl text-navy sm:text-4xl">{SPECIAL_POST.title}</h3>
+              <p className="mt-3 max-w-2xl text-muted-foreground">{SPECIAL_POST.text}</p>
+              <a
+                href={whatsappLink(SPECIAL_POST.msg)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center gap-2 font-bold uppercase tracking-wider text-navy transition-colors hover:text-red"
+              >
+                Conocer más <ArrowRight className="size-4" />
+              </a>
+            </div>
+          </article>
+        </Reveal>
       </div>
     </section>
   );
@@ -409,52 +430,6 @@ export function GallerySection() {
   );
 }
 
-const WAYS = [
-  { icon: HandHeart, title: "Donaciones", text: "Tu aporte económico financia actividades, transporte e implementos.", msg: "Hola, quiero hacer una donación." },
-  { icon: Users, title: "Voluntariado", text: "Comparte tu tiempo y talento como entrenador, tutor o apoyo en eventos.", msg: "Hola, quiero ser voluntario/a." },
-  { icon: Package, title: "Implementos deportivos", text: "Balones, bates, guantes, uniformes y calzado en buen estado.", msg: "Hola, quiero donar implementos deportivos." },
-  { icon: Gift, title: "Regalos y aportes", text: "Haz parte de nuestras jornadas solidarias y navideñas.", msg: "Hola, quiero aportar regalos para las jornadas." },
-  { icon: Handshake, title: "Alianzas y patrocinio", text: "Empresas y organizaciones que quieran sumar su marca al cambio.", msg: "Hola, represento una organización y queremos ser aliados." },
-];
-
-export function Help() {
-  return (
-    <section id="ayudar" className="relative overflow-hidden bg-red py-24 text-primary-foreground lg:py-36">
-      <span aria-hidden className="pointer-events-none absolute -left-10 bottom-0 font-display text-[18rem] leading-none text-primary-foreground/10 md:text-[28rem]">NH</span>
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <p className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em]"><span className="h-0.5 w-10 bg-current" /> Cómo ayudar</p>
-          <h2 className="mt-5 font-display text-5xl sm:text-6xl lg:text-8xl">Tú también puedes ser parte del cambio.</h2>
-          <p className="mt-6 text-xl text-primary-foreground/85">Cada balón, cada hora y cada aporte abre una puerta para un niño de Cartagena.</p>
-        </Reveal>
-        <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {WAYS.map((w, i) => (
-            <Reveal key={w.title} delay={i * 80}>
-              <a href={whatsappLink(w.msg)} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col bg-navy-deep p-7 text-on-navy transition-all duration-300 hover:-translate-y-2 hover:bg-navy hover:shadow-xl">
-                <w.icon className="size-9 text-red transition-all duration-300 group-hover:scale-110 group-hover:rotate-12" />
-                <h3 className="mt-6 font-display text-2xl transition-colors duration-300 group-hover:text-red">{w.title}</h3>
-                <p className="mt-3 flex-1 text-sm text-on-navy-muted">{w.text}</p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-gold transition-all duration-300 group-hover:translate-x-1">Escríbenos <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" /></span>
-              </a>
-            </Reveal>
-          ))}
-        </div>
-        <Reveal className="mt-10">
-          <div className="flex flex-col gap-6 border-2 border-dashed border-primary-foreground/40 p-8 md:flex-row md:items-center md:justify-between">
-            <div>
-              <h3 className="font-display text-3xl">Información para donaciones</h3>
-              <p className="mt-2 text-primary-foreground/85">Muy pronto publicaremos aquí los medios oficiales para donar. Mientras tanto, escríbenos y te contamos cómo hacerlo.</p>
-            </div>
-            <a href={whatsappLink("Hola, quiero saber cómo donar a la Fundación Neder Horta.")} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-sm bg-on-navy px-7 py-4 font-bold uppercase tracking-wider text-navy-deep transition hover:-translate-y-0.5">
-              <MessageCircle className="size-5" /> Quiero donar
-            </a>
-          </div>
-        </Reveal>
-      </div>
-    </section>
-  );
-}
-
 export function Contact() {
   return (
     <section id="contacto" className="bg-background py-24 lg:py-36">
@@ -462,12 +437,24 @@ export function Contact() {
         <Reveal>
           <Eyebrow>Contacto</Eyebrow>
           <h2 className="mt-5 font-display text-5xl text-navy sm:text-6xl lg:text-7xl">Hablemos <span className="text-red">hoy</span></h2>
-          <p className="mt-6 text-lg text-muted-foreground">¿Quieres inscribir a tu hijo, apoyar o conocer más? Estamos a un mensaje de distancia.</p>
+          <p className="mt-6 text-lg text-muted-foreground">¿Quieres inscribir a tu hijo, conocer nuestros semilleros o comunicarte con nosotros? Estamos a un mensaje de distancia.</p>
           <ul className="mt-10 space-y-6">
             <li>
               <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4">
                 <span className="inline-flex size-12 shrink-0 items-center justify-center bg-navy text-on-navy transition group-hover:bg-red"><MessageCircle /></span>
                 <span><span className="block text-sm uppercase tracking-widest text-muted-foreground">WhatsApp</span><span className="font-display text-3xl text-navy">{WHATSAPP_DISPLAY}</span></span>
+              </a>
+            </li>
+            <li>
+              <a href={whatsappLink(undefined, WHATSAPP_SECONDARY_NUMBER)} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4">
+                <span className="inline-flex size-12 shrink-0 items-center justify-center bg-navy text-on-navy transition group-hover:bg-red"><MessageCircle /></span>
+                <span><span className="block text-sm uppercase tracking-widest text-muted-foreground">WhatsApp</span><span className="font-display text-3xl text-navy">{WHATSAPP_SECONDARY_DISPLAY}</span></span>
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${EMAIL}`} className="group flex items-start gap-4">
+                <span className="inline-flex size-12 shrink-0 items-center justify-center bg-navy text-on-navy transition group-hover:bg-red"><Mail /></span>
+                <span><span className="block text-sm uppercase tracking-widest text-muted-foreground">Correo electrónico</span><span className="break-all text-base font-semibold text-navy transition-colors group-hover:text-red sm:text-lg">{EMAIL}</span></span>
               </a>
             </li>
             <li>
@@ -479,7 +466,16 @@ export function Contact() {
           </ul>
           <div className="mt-10 flex flex-wrap gap-3">
             {SOCIALS.map((s) => (
-              <a key={s.name} href={s.href} className="rounded-sm border-2 border-navy px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy transition hover:bg-navy hover:text-on-navy">{s.name}</a>
+              <a
+                key={s.name}
+                href={s.href}
+                target={s.href !== "#" ? "_blank" : undefined}
+                rel={s.href !== "#" ? "noopener noreferrer" : undefined}
+                className="inline-flex items-center gap-2 rounded-sm border-2 border-navy px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy transition hover:bg-navy hover:text-on-navy"
+              >
+                {s.name === "Instagram" && <Instagram className="size-4" aria-hidden />}
+                {s.name}
+              </a>
             ))}
           </div>
         </Reveal>
@@ -507,6 +503,9 @@ export function Footer() {
             </div>
           </div>
           <p className="mt-6 max-w-md text-on-navy-muted">Usamos el deporte como herramienta de transformación social para niños y jóvenes de Cartagena.</p>
+          <p className="mt-4 text-xs tracking-wide text-on-navy-muted/80">
+            Razón social: {LEGAL_NAME} · NIT: {NIT}
+          </p>
         </div>
         <nav aria-label="Pie de página">
           <p className="font-display text-xl text-red">Navegación</p>
@@ -518,8 +517,23 @@ export function Footer() {
           <p className="font-display text-xl text-red">Contacto</p>
           <ul className="mt-4 space-y-3 text-on-navy-muted">
             <li><a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="hover:text-on-navy">WhatsApp: {WHATSAPP_DISPLAY}</a></li>
+            <li><a href={whatsappLink(undefined, WHATSAPP_SECONDARY_NUMBER)} target="_blank" rel="noopener noreferrer" className="hover:text-on-navy">WhatsApp: {WHATSAPP_SECONDARY_DISPLAY}</a></li>
+            <li><a href={`mailto:${EMAIL}`} className="break-all hover:text-on-navy">{EMAIL}</a></li>
             <li>{ADDRESS}</li>
-            <li className="flex gap-4 pt-2">{SOCIALS.map((s) => <a key={s.name} href={s.href} className="hover:text-on-navy">{s.name}</a>)}</li>
+            <li className="flex flex-wrap items-center gap-4 pt-2">
+              {SOCIALS.map((s) => (
+                <a
+                  key={s.name}
+                  href={s.href}
+                  target={s.href !== "#" ? "_blank" : undefined}
+                  rel={s.href !== "#" ? "noopener noreferrer" : undefined}
+                  className="inline-flex items-center gap-1.5 hover:text-on-navy"
+                >
+                  {s.name === "Instagram" && <Instagram className="size-4" aria-hidden />}
+                  {s.name}
+                </a>
+              ))}
+            </li>
           </ul>
         </div>
       </div>

@@ -44,12 +44,10 @@ export function Navbar() {
         </ul>
         <div className="flex items-center gap-2">
           <a
-            href={whatsappLink("Hola, quiero apoyar a la Fundación Neder Horta.")}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#actividades"
             className="hidden shrink-0 whitespace-nowrap rounded-sm bg-red px-4 py-2 text-xs font-bold uppercase tracking-wider text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-[0_8px_20px_-8px_var(--red)] md:inline-flex"
           >
-            Apoyar la fundación
+            Afiliaciones
           </a>
           <button
             type="button"
@@ -74,12 +72,11 @@ export function Navbar() {
             ))}
             <li className="pt-3">
               <a
-                href={whatsappLink("Hola, quiero apoyar a la Fundación Neder Horta.")}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#actividades"
+                onClick={() => setOpen(false)}
                 className="block rounded-sm bg-red py-4 text-center font-bold uppercase tracking-wider text-primary-foreground"
               >
-                Apoyar la fundación
+                Afiliaciones
               </a>
             </li>
           </ul>

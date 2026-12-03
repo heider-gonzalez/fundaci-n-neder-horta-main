@@ -9,7 +9,7 @@ const schema = z.object({
   message: z.string().trim().min(1, "Escribe tu mensaje").max(1000, "Máximo 1000 caracteres"),
 });
 
-const INTERESTS = ["Inscribir a mi hijo/a", "Hacer una donación", "Ser voluntario/a", "Alianza o patrocinio", "Otro"];
+const INTERESTS = ["Afiliación / Inscribir a mi hijo/a", "Semilleros deportivos", "Alianza institucional", "Otro"];
 
 export function ContactForm() {
   const [errors, setErrors] = useState<Record<string, string>>({});
